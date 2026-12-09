@@ -1,4 +1,4 @@
-FROM owncloud/ubuntu:24.04@sha256:f4a6a7495080679b39e0f22102ccd5c040314788fde31915f01a3843c18e4df9
+FROM owncloud/ubuntu:24.04@sha256:07e4b8948bfecf7f37ceb91084d2681de762b40aa6c192ca084aeb48ea86733e
 
 LABEL maintainer="ownCloud GmbH <devops@owncloud.com>" \
   org.opencontainers.image.authors="wnCloud DevOps <devops@owncloud.com>" \
